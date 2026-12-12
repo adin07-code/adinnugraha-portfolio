@@ -65,6 +65,8 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -73,7 +75,8 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.65;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
   transition: background 0.2s ease, color 0.2s ease;
 }
 
@@ -304,10 +307,21 @@ body {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.25fr 0.95fr;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
   gap: 2.2rem;
   align-items: center;
   margin-bottom: 2.5rem;
+}
+
+.hero-left,
+.hero-right,
+.profile-spotlight,
+.projects-header,
+.card,
+.project-card,
+.timeline-item {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .status-pill {
@@ -1015,7 +1029,7 @@ body {
   .skills-grid,
   .projects-grid,
   .timeline {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .metrics-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1117,8 +1131,10 @@ body {
     font-size: 1.08rem;
   }
   .terminal-body {
-    padding: 0.95rem 1.1rem 1.1rem;
-    font-size: 0.76rem;
+    padding: 0.9rem 1rem 1.05rem;
+    font-size: 0.72rem;
+    white-space: pre-wrap;
+    word-break: break-word;
   }
   .section {
     padding: 2.75rem 0;
@@ -1137,6 +1153,9 @@ body {
     min-height: 42px;
   }
   .filter-bar {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
     flex-wrap: nowrap;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
