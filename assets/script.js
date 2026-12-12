@@ -8,22 +8,24 @@
   const copyBtn = document.getElementById('copyEmailBtn');
   const yearEl = document.getElementById('year');
 
-  // Dynamic copyright year
   if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
   }
 
-  // Persisted Dark / Light theme
-  const savedTheme = localStorage.getItem('theme');
+  // Persisted theme (defaults to crisp high-contrast Light mode)
+  const STORAGE_KEY = 'adinnugraha_theme_v2';
+  const savedTheme = localStorage.getItem(STORAGE_KEY);
   if (savedTheme === 'light' || savedTheme === 'dark') {
     root.setAttribute('data-theme', savedTheme);
+  } else {
+    root.setAttribute('data-theme', 'light');
   }
 
   if (themeToggle) {
     themeToggle.addEventListener('click', () => {
       const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
       root.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
+      localStorage.setItem(STORAGE_KEY, next);
     });
   }
 
