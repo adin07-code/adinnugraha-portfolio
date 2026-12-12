@@ -112,17 +112,14 @@ body {
   letter-spacing: -0.02em;
 }
 
-.brand-mark {
+.brand-avatar {
   width: 36px;
   height: 36px;
-  border-radius: 10px;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(135deg, #2563eb, #4f46e5);
-  color: #ffffff;
-  font-size: 0.88rem;
-  font-weight: 800;
-  box-shadow: 0 6px 16px -6px rgba(37, 99, 235, 0.6);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 2px solid var(--primary);
+  box-shadow: 0 4px 12px -4px rgba(37, 99, 235, 0.45);
 }
 
 .brand-accent {
@@ -228,6 +225,16 @@ body {
 
 .btn-dark:hover {
   opacity: 0.9;
+}
+
+.btn-linkedin {
+  background: #0a66c2;
+  color: #ffffff;
+  border-color: #0a66c2;
+}
+
+.btn-linkedin:hover {
+  background: #004182;
 }
 
 .btn-outline {
@@ -349,46 +356,77 @@ body {
   gap: 0.75rem;
 }
 
-/* Spotlight Terminal Card (always crisp dark navy with pure bright code text) */
-.terminal-card {
-  border-radius: 18px;
+/* Profile & Code Spotlight Card */
+.profile-spotlight {
+  border-radius: 20px;
   background: #0f172a;
   border: 1px solid #334155;
   color: #f8fafc;
-  box-shadow: 0 22px 45px -18px rgba(15, 23, 42, 0.45);
+  box-shadow: 0 24px 50px -18px rgba(15, 23, 42, 0.5);
   overflow: hidden;
 }
 
-.terminal-bar {
+.profile-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 0.8rem 1.1rem;
-  background: #1e293b;
+  gap: 1.15rem;
+  padding: 1.35rem 1.4rem;
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
   border-bottom: 1px solid #334155;
 }
 
-.terminal-dots {
-  display: flex;
-  gap: 0.45rem;
+.profile-photo-wrap {
+  position: relative;
+  flex-shrink: 0;
 }
 
-.dot { width: 11px; height: 11px; border-radius: 50%; }
-.dot.red { background: #f87171; }
-.dot.yellow { background: #fbbf24; }
-.dot.green { background: #34d399; }
+.profile-photo {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 3px solid #3b82f6;
+  box-shadow: 0 8px 22px -6px rgba(59, 130, 246, 0.65);
+  display: block;
+}
 
-.terminal-title {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.76rem;
+.profile-online {
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #22c55e;
+  border: 2.5px solid #0f172a;
+}
+
+.profile-name {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.profile-role {
+  margin: 0.2rem 0 0.25rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #93c5fd;
+}
+
+.profile-loc {
+  margin: 0;
+  font-size: 0.8rem;
   color: #cbd5e1;
 }
 
 .terminal-body {
   margin: 0;
-  padding: 1.25rem 1.35rem;
+  padding: 1.15rem 1.4rem 1.35rem;
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   line-height: 1.7;
   overflow-x: auto;
   color: #f8fafc;
@@ -587,7 +625,78 @@ body {
 .project-card {
   display: flex;
   flex-direction: column;
-  gap: 0.9rem;
+  padding: 0;
+  overflow: hidden;
+}
+
+.project-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: none;
+  border-bottom: 1.5px solid var(--border);
+  background: #0f172a;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.project-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.project-card:hover .project-thumb img {
+  transform: scale(1.04);
+}
+
+.thumb-zoom {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  padding: 0.3rem 0.65rem;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.82);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.project-thumb:hover .thumb-zoom,
+.project-thumb:focus-visible .thumb-zoom {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding: 1.35rem 1.45rem 1.45rem;
+  flex-grow: 1;
+}
+
+.feature-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--text-body);
+  font-size: 0.86rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.feature-list li::marker {
+  color: var(--primary);
 }
 
 .project-card:hover {
@@ -784,6 +893,74 @@ body {
 
 .footer a:hover {
   text-decoration: underline;
+}
+
+/* Lightbox Modal */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(7, 11, 20, 0.84);
+  backdrop-filter: blur(6px);
+}
+
+.lightbox-content {
+  position: relative;
+  z-index: 1;
+  width: min(1040px, 100%);
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 30px 70px -15px rgba(0, 0, 0, 0.75);
+}
+
+.lightbox-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1.15rem;
+  background: #1e293b;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.lightbox-close {
+  border: none;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.lightbox-content img {
+  width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  display: block;
+  background: #0b1120;
 }
 
 /* Floating WhatsApp Bubble */
