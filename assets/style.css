@@ -824,6 +824,7 @@ body {
 .accent-indigo { border-top: 4px solid #6366f1; }
 .accent-emerald { border-top: 4px solid #059669; }
 .accent-amber { border-top: 4px solid #d97706; }
+.accent-crimson { border-top: 4px solid #b91c1c; }
 
 /* About */
 .about-grid {
@@ -1090,11 +1091,13 @@ body {
 .badge-emerald { background: #d1fae5; color: #065f46; }
 .badge-indigo { background: #e0e7ff; color: #3730a3; }
 .badge-amber { background: #fef3c7; color: #92400e; }
+.badge-crimson { background: #fee2e2; color: #991b1b; }
 
 [data-theme="dark"] .badge-blue { background: rgba(59, 130, 246, 0.22); color: #93c5fd; }
 [data-theme="dark"] .badge-emerald { background: rgba(16, 185, 129, 0.22); color: #6ee7b7; }
 [data-theme="dark"] .badge-indigo { background: rgba(99, 102, 241, 0.25); color: #c7d2fe; }
 [data-theme="dark"] .badge-amber { background: rgba(245, 158, 11, 0.22); color: #fcd34d; }
+[data-theme="dark"] .badge-crimson { background: rgba(220, 38, 38, 0.24); color: #fca5a5; }
 
 .live-indicator {
   display: inline-flex;
