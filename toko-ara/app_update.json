@@ -1,8 +1,8 @@
 {
   "appName": "TokoAra",
-  "versionName": "1.2.1",
-  "versionCode": 4,
-  "apkUrl": "https://adinnugraha.site/toko-ara/downloads/TokoAra-v1.2.1-release.apk",
-  "apkSha256": "147ff7ba93bcb9e33dc23776c71b95d08860ed40e3efee9adfe6abf5d052b593",
-  "changelog": "Tampilan halaman login disederhanakan (pilihan Masuk Sebagai dihapus — login langsung dengan Username & Password), tetap mendukung semua role (Admin, Kasir, Pelanggan) secara otomatis."
+  "versionName": "1.3.0",
+  "versionCode": 5,
+  "apkUrl": "https://adinnugraha.site/toko-ara/downloads/TokoAra-v1.3.0-release.apk",
+  "apkSha256": "483ac231c05e13de3caf0385b222136011a054edf9897bbe1a1370b275138599",
+  "changelog": "Fitur baru v1.3.0: Popup konfirmasi keluar di semua halaman, tombol Masuk + Register Akun Pembeli, aktivasi Member di dalam akun, form pengajuan Reseller (nama toko, jenis usaha, alamat, no WA) + menu persetujuan Admin."
 }
