@@ -1,8 +1,8 @@
 {
   "appName": "GSI",
-  "versionName": "1.7.1",
-  "versionCode": 16,
-  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.7.1-release.apk",
-  "apkSha256": "3821ffa2a8135c12a4eb0a7b0878ebeeee9b2bff371ba9c73725e7785b95760f",
-  "changelog": "Pembaruan v1.7.1: Menghapus semua cabang/gudang demo lama (TOKO ARA 1/2, CEMARA INDAH, GUDANG ARA, GUDANG CEMARA SATU/DUA) secara otomatis (migrasi skema v4), membersihkan tombol Pilih Cabang/Gudang dan chip gudang di Dashboard, serta merapikan header Beranda agar tidak terpotong di layar HP."
+  "versionName": "1.8.0",
+  "versionCode": 17,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.8.0-release.apk",
+  "apkSha256": "6c3ce629d55ac10640913ee147b959ca253936b1d0fd4a1d8c296fd2d99f988d",
+  "changelog": "Pembaruan v1.8.0: Database dibersihkan total (migrasi skema v5) — semua data demo barang, customer, supplier, penjualan, pembelian, pesanan, riwayat stok, dan akun lama dihapus, hanya menyisakan 1 akun Admin (Master) siap dipakai dari nol."
 }
