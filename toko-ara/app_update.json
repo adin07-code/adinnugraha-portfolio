@@ -1,8 +1,8 @@
 {
-  "appName": "TokoAra",
-  "versionName": "1.3.2",
-  "versionCode": 7,
-  "apkUrl": "https://adinnugraha.site/toko-ara/downloads/TokoAra-v1.3.2-release.apk",
-  "apkSha256": "32c199371ecd11dee2076c6cf7fab1b17f3369ab83bd2c6c0c451910ea2760b2",
-  "changelog": "Pembersihan teks placeholder Contoh di form Register Pembeli, Pengajuan Reseller, dan Absensi agar tampilan form lebih bersih."
+  "appName": "GSI",
+  "versionName": "1.4.0",
+  "versionCode": 8,
+  "apkUrl": "https://adinnugraha.site/toko-ara/downloads/GSI-v1.4.0-release.apk",
+  "apkSha256": "4c94c6609f7ae54dafa19ff60ee95080f0847a4628740ba2c9dda004d8fed3eb",
+  "changelog": "Rebranding resmi aplikasi menjadi GSI (Griya Sarana Informatika) di seluruh halaman Android, iOS, Web/PWA, serta peningkatan tampilan multi-perangkat."
 }
