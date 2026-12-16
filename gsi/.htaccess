@@ -15,7 +15,7 @@ DirectoryIndex index.html
     </FilesMatch>
 
     <FilesMatch "\.apk$">
-        Header set Content-Disposition "attachment; filename=GSI-v1.4.1-release.apk"
+        Header set Content-Disposition "attachment; filename=GSI-v1.4.2-release.apk"
     </FilesMatch>
 </IfModule>
 
@@ -23,14 +23,15 @@ DirectoryIndex index.html
     RewriteEngine On
     RewriteBase /gsi/
 
-    # Redirect URL lama agar HP versi sebelumnya tetap otomatis dapat GSI v1.4.1
-    RewriteRule ^downloads/TokoAraPOS-v1\.0\.0-release\.apk$ /gsi/downloads/GSI-v1.4.1-release.apk [R=302,L]
-    RewriteRule ^downloads/TokoAra-v1\.2\.0-release\.apk$ /gsi/downloads/GSI-v1.4.1-release.apk [R=302,L]
-    RewriteRule ^downloads/TokoAra-v1\.2\.1-release\.apk$ /gsi/downloads/GSI-v1.4.1-release.apk [R=302,L]
-    RewriteRule ^downloads/TokoAra-v1\.3\.0-release\.apk$ /gsi/downloads/GSI-v1.4.1-release.apk [R=302,L]
-    RewriteRule ^downloads/TokoAra-v1\.3\.1-release\.apk$ /gsi/downloads/GSI-v1.4.1-release.apk [R=302,L]
-    RewriteRule ^downloads/TokoAra-v1\.3\.2-release\.apk$ /gsi/downloads/GSI-v1.4.1-release.apk [R=302,L]
-    RewriteRule ^downloads/GSI-v1\.4\.0-release\.apk$ /gsi/downloads/GSI-v1.4.1-release.apk [R=302,L]
+    # Redirect URL lama agar HP versi sebelumnya tetap otomatis dapat GSI v1.4.2
+    RewriteRule ^downloads/TokoAraPOS-v1\.0\.0-release\.apk$ /gsi/downloads/GSI-v1.4.2-release.apk [R=302,L]
+    RewriteRule ^downloads/TokoAra-v1\.2\.0-release\.apk$ /gsi/downloads/GSI-v1.4.2-release.apk [R=302,L]
+    RewriteRule ^downloads/TokoAra-v1\.2\.1-release\.apk$ /gsi/downloads/GSI-v1.4.2-release.apk [R=302,L]
+    RewriteRule ^downloads/TokoAra-v1\.3\.0-release\.apk$ /gsi/downloads/GSI-v1.4.2-release.apk [R=302,L]
+    RewriteRule ^downloads/TokoAra-v1\.3\.1-release\.apk$ /gsi/downloads/GSI-v1.4.2-release.apk [R=302,L]
+    RewriteRule ^downloads/TokoAra-v1\.3\.2-release\.apk$ /gsi/downloads/GSI-v1.4.2-release.apk [R=302,L]
+    RewriteRule ^downloads/GSI-v1\.4\.0-release\.apk$ /gsi/downloads/GSI-v1.4.2-release.apk [R=302,L]
+    RewriteRule ^downloads/GSI-v1\.4\.1-release\.apk$ /gsi/downloads/GSI-v1.4.2-release.apk [R=302,L]
 
     RewriteRule ^api/ - [L]
     RewriteRule ^downloads/ - [L]

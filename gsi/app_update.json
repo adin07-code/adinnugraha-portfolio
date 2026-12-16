@@ -1,8 +1,8 @@
 {
   "appName": "GSI",
-  "versionName": "1.4.1",
-  "versionCode": 9,
-  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.4.1-release.apk",
-  "apkSha256": "c6b992f5ad9145834e6cf48b1326bfcd9a909fcb13485809beb6d1ceb2cca2ca",
-  "changelog": "Pemindahan resmi folder web & unduhan APK ke /gsi/ (adinnugraha.site/gsi/) beserta redirect otomatis dari URL lama."
+  "versionName": "1.4.2",
+  "versionCode": 10,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.4.2-release.apk",
+  "apkSha256": "d30da76327ed27dfe86a4e660980b99b42ab4b364c644539e693253b75d59432",
+  "changelog": "Perbaikan gesture usap-kembali (swipe back) di HP: popup Keluar Aplikasi kini selalu muncul di Beranda, Portal Pembeli, maupun Login, dan 1x klik Ya Keluar langsung keluar tanpa perlu usap dua kali."
 }
