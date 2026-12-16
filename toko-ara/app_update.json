@@ -1,0 +1,7 @@
+{
+  "appName": "TokoAra",
+  "versionName": "1.1.0",
+  "versionCode": 2,
+  "apkUrl": "https://adinnugraha.site/toko-ara/downloads/TokoAraPOS-v1.0.0-release.apk",
+  "changelog": "Halaman Login TokoAra baru (Admin, Kasir, Pelanggan Berlevel), tampilan ramah awam, Logo resmi GSI, Rust Native Engine, dan Auto-Update langsung di dalam aplikasi."
+}
