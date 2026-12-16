@@ -3,10 +3,11 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"assets/AssetManifest.bin": "693635b5258fe5f1cda720cf224f158c",
-"assets/AssetManifest.bin.json": "69a99f98c8b1fb8111c5fb961769fcd8",
+const RESOURCES = {"assets/AssetManifest.bin": "e9d1e4ca42cffcbd1552661c91da4858",
+"assets/AssetManifest.bin.json": "ed442e19edb5d46eb560f5e646a2bfa1",
+"assets/assets/images/logo_gsi.png": "616a35b59a5de0e86c744d95a537aec1",
 "assets/FontManifest.json": "dc3d03800ccca4601324923c0b1d6d57",
-"assets/fonts/MaterialIcons-Regular.otf": "58185f2ae1e6ca4d2faeb6fa3e5173bf",
+"assets/fonts/MaterialIcons-Regular.otf": "08f556bb51d488333c3f74b425938ef4",
 "assets/NOTICES": "32e782ae8cd874b29b5b4b23d6afd48e",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "33b7d9392238c04c131b6ce224e13711",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
@@ -23,17 +24,17 @@ const RESOURCES = {"assets/AssetManifest.bin": "693635b5258fe5f1cda720cf224f158c
 "canvaskit/skwasm_heavy.js": "740d43a6b8240ef9e23eed8c48840da4",
 "canvaskit/skwasm_heavy.js.symbols": "0755b4fb399918388d71b59ad390b055",
 "canvaskit/skwasm_heavy.wasm": "b0be7910760d205ea4e011458df6ee01",
-"favicon.png": "5dcef449791fa27946b3d35ad8803796",
+"favicon.png": "eb95a66bfeeb8a27f42e6bb8dc619afc",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
-"flutter_bootstrap.js": "b4ca7b691cf53f62b6b50d2abe6c33b1",
-"icons/Icon-192.png": "ac9a721a12bbc803b44f645561ecb1e1",
-"icons/Icon-512.png": "96e752610906ba2a93c65f8abe1645f1",
-"icons/Icon-maskable-192.png": "c457ef57daa1d16f64b27b786ec2ea3c",
-"icons/Icon-maskable-512.png": "301a7604d45b3e739efc881eb04896ea",
+"flutter_bootstrap.js": "4f24b74b01a184e25425ff060754cb64",
+"icons/Icon-192.png": "cdda1b5d18015a98bd5be7b5845ec5c3",
+"icons/Icon-512.png": "e14add7e8c84175b68aedec25e3f50e3",
+"icons/Icon-maskable-192.png": "10d58714f8ef7133e5eb2adf4c4a9317",
+"icons/Icon-maskable-512.png": "cbc4e912005ebee7acca65245831bb6a",
 "index.html": "a8f8e3c5040c5f2a860577b7bfa15ea7",
 "/": "a8f8e3c5040c5f2a860577b7bfa15ea7",
-"main.dart.js": "7f3f8b128b996e953bc0dbfb49a393a5",
-"manifest.json": "867c791e3d09165963d706996a14c8bf",
+"main.dart.js": "8b581a490131ff095819b6f63e74f825",
+"manifest.json": "0a64371ed2e05525db5fedf1683dd1dd",
 "version.json": "3b839d9a50c7e8661aeeacb660f4f78a"};
 // The application shell files that are downloaded before a service worker can
 // start.
