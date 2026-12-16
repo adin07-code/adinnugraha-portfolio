@@ -1,8 +1,8 @@
 {
   "appName": "GSI",
-  "versionName": "1.6.0",
-  "versionCode": 14,
-  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.6.0-release.apk",
-  "apkSha256": "0b8ebe33df99bde3e27db73439b40a01a83fe4856d2a0ee4f5b41ece6947b077",
-  "changelog": "Fitur baru v1.6.0: Super Admin (Developer) & Kasir (Reseller) — Admin memiliki kendali penuh untuk mengubah/edit semua akun (Reseller ke Member, Member ke Pembeli Biasa, naikkan level, edit profil/toko/GMaps, reset password, batalkan status, hingga hapus akun permanen)."
+  "versionName": "1.7.0",
+  "versionCode": 15,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.7.0-release.apk",
+  "apkSha256": "385165b594f3a342260a82a94b24613eaec180ce883b935d7d00e6818bff83e5",
+  "changelog": "Fitur baru v1.7.0: 1) Hanya tersisa akun Admin (Master) bawaan (semua akun demo lama dihapus otomatis). 2) Member bertingkat otomatis berdasarkan total belanja (Biasa -> Bronze Rp500rb -> Silver Rp1,5jt -> Gold Rp3,5jt -> Platinum Rp7jt). 3) Member yang disetujui Reseller otomatis berubah menjadi Akun Kasir bertuliskan nama tokonya. 4) Harga berjenjang berbeda di setiap level akun — Reseller selalu harga paling murah."
 }
