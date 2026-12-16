@@ -1,8 +1,8 @@
 {
   "appName": "GSI",
-  "versionName": "1.7.0",
-  "versionCode": 15,
-  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.7.0-release.apk",
-  "apkSha256": "385165b594f3a342260a82a94b24613eaec180ce883b935d7d00e6818bff83e5",
-  "changelog": "Fitur baru v1.7.0: 1) Hanya tersisa akun Admin (Master) bawaan (semua akun demo lama dihapus otomatis). 2) Member bertingkat otomatis berdasarkan total belanja (Biasa -> Bronze Rp500rb -> Silver Rp1,5jt -> Gold Rp3,5jt -> Platinum Rp7jt). 3) Member yang disetujui Reseller otomatis berubah menjadi Akun Kasir bertuliskan nama tokonya. 4) Harga berjenjang berbeda di setiap level akun — Reseller selalu harga paling murah."
+  "versionName": "1.7.1",
+  "versionCode": 16,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.7.1-release.apk",
+  "apkSha256": "3821ffa2a8135c12a4eb0a7b0878ebeeee9b2bff371ba9c73725e7785b95760f",
+  "changelog": "Pembaruan v1.7.1: Menghapus semua cabang/gudang demo lama (TOKO ARA 1/2, CEMARA INDAH, GUDANG ARA, GUDANG CEMARA SATU/DUA) secara otomatis (migrasi skema v4), membersihkan tombol Pilih Cabang/Gudang dan chip gudang di Dashboard, serta merapikan header Beranda agar tidak terpotong di layar HP."
 }
