@@ -1,8 +1,8 @@
 {
   "appName": "TokoAra",
-  "versionName": "1.2.0",
-  "versionCode": 3,
-  "apkUrl": "https://adinnugraha.site/toko-ara/downloads/TokoAra-v1.2.0-release.apk",
-  "apkSha256": "7bb4ad9fcd5c47f6096dd9a1d2afbc574e0ef77560be89d7f0a989dfc328bd48",
-  "changelog": "Keamanan diperketat: Password SHA-256, Proteksi Brute-Force, Anti-Screenshot, Verifikasi SHA-256 APK Update, Database Anti-Hilang (Backup Ganda + Export/Restore), & Hardening API Hostinger."
+  "versionName": "1.2.1",
+  "versionCode": 4,
+  "apkUrl": "https://adinnugraha.site/toko-ara/downloads/TokoAra-v1.2.1-release.apk",
+  "apkSha256": "147ff7ba93bcb9e33dc23776c71b95d08860ed40e3efee9adfe6abf5d052b593",
+  "changelog": "Tampilan halaman login disederhanakan (pilihan Masuk Sebagai dihapus — login langsung dengan Username & Password), tetap mendukung semua role (Admin, Kasir, Pelanggan) secara otomatis."
 }
