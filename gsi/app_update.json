@@ -1,0 +1,8 @@
+{
+  "appName": "GSI",
+  "versionName": "1.4.1",
+  "versionCode": 9,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.4.1-release.apk",
+  "apkSha256": "c6b992f5ad9145834e6cf48b1326bfcd9a909fcb13485809beb6d1ceb2cca2ca",
+  "changelog": "Pemindahan resmi folder web & unduhan APK ke /gsi/ (adinnugraha.site/gsi/) beserta redirect otomatis dari URL lama."
+}

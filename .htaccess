@@ -4,6 +4,8 @@ DirectoryIndex index.html
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteRule ^\. - [F,L]
+    # Redirect permanen folder lama /toko-ara/ ke /gsi/ agar link lama & auto-update HP tetap jalan
+    RewriteRule ^toko-ara/?(.*)$ /gsi/$1 [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>

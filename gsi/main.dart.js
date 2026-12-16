@@ -29432,7 +29432,7 @@ _.c=_.b=_.a=!1
 _.d=0
 _.e=null
 _.f="Terverifikasi (SHA-256 + Backup Ganda)"
-_.r="https://adinnugraha.site/toko-ara/api"
+_.r="https://adinnugraha.site/gsi/api"
 _.w="GSI-TOKO-ARA-2026-KEY"
 _.y=_.x=!1
 _.z="Mode lokal (siap dihubungkan ke toko.adinnugraha.site)"
@@ -30862,7 +30862,7 @@ _.d=d
 _.e=e
 _.f=f},
 aKM(a){var s=B.c.bf(a),r=s.length
-if(r===0)return"https://adinnugraha.site/toko-ara/api"
+if(r===0)return"https://adinnugraha.site/gsi/api"
 return B.c.m3(s,"/")?B.c.a8(s,0,r-1):s},
 aKL(a){var s="application/json",r=t.N
 return A.ap(["Content-Type",s,"Accept",s,"X-API-Key",B.c.bf(a)],r,r)},
@@ -97987,7 +97987,7 @@ if(e)A.a2O(!0)
 p=A.ar(f.h(0,"toko_ara_cloud_config_v1"))
 if(p!=null&&p.length!==0)try{o=t.P.a(B.b_.nn(p,null))
 e=A.ar(J.ey(o,"apiBaseUrl"))
-q.r=e==null?"https://adinnugraha.site/toko-ara/api":e
+q.r=e==null?"https://adinnugraha.site/gsi/api":e
 e=A.ar(J.ey(o,"apiKey"))
 q.w=e==null?"GSI-TOKO-ARA-2026-KEY":e
 e=A.eI(J.ey(o,"autoSync"))
@@ -98219,7 +98219,7 @@ y3(a,b,c){return this.aAN(a,b,c)},
 aAN(a,b,c){var s=0,r=A.z(t.H),q=this,p
 var $async$y3=A.A(function(d,e){if(d===1)return A.w(e,r)
 for(;;)switch(s){case 0:p=B.c.bf(a)
-q.r=p.length===0?"https://adinnugraha.site/toko-ara/api":p
+q.r=p.length===0?"https://adinnugraha.site/gsi/api":p
 p=B.c.bf(b)
 q.w=p.length===0?"GSI-TOKO-ARA-2026-KEY":p
 q.x=c
@@ -100332,7 +100332,7 @@ l=q?"Mode Terang":"Mode Gelap"
 l=A.dG(d,d,A.cS(q?B.rH:B.rE,d,d,d),d,d,new A.awP(b),d,d,l,d)
 i=b.x
 h=i?B.Nu:B.NY
-l=A.b([l,A.dG(d,d,A.cS(h,i?B.pO:B.l,d,d),d,d,new A.awQ(a),d,d,"Sinkronisasi Cloud (adinnugraha.site/toko-ara/api)",d)],s)
+l=A.b([l,A.dG(d,d,A.cS(h,i?B.pO:B.l,d,d),d,d,new A.awQ(a),d,d,"Sinkronisasi Cloud (adinnugraha.site/gsi/api)",d)],s)
 if(r)l.push(A.dG(d,d,B.OY,d,d,new A.awR(e,a,b),d,d,"Pilih Cabang ("+b.id+")",d))
 l.push(A.dG(d,d,B.mG,d,d,new A.awS(e,a,b),d,d,"Logout / Ganti Operator",d))
 m=A.aJ7(l,m,f)
