@@ -1,8 +1,8 @@
 {
   "appName": "TokoAra",
-  "versionName": "1.3.0",
-  "versionCode": 5,
-  "apkUrl": "https://adinnugraha.site/toko-ara/downloads/TokoAra-v1.3.0-release.apk",
-  "apkSha256": "483ac231c05e13de3caf0385b222136011a054edf9897bbe1a1370b275138599",
-  "changelog": "Fitur baru v1.3.0: Popup konfirmasi keluar di semua halaman, tombol Masuk + Register Akun Pembeli, aktivasi Member di dalam akun, form pengajuan Reseller (nama toko, jenis usaha, alamat, no WA) + menu persetujuan Admin."
+  "versionName": "1.3.1",
+  "versionCode": 6,
+  "apkUrl": "https://adinnugraha.site/toko-ara/downloads/TokoAra-v1.3.1-release.apk",
+  "apkSha256": "b0eb549f388dabdd4fdceaf668da8f7f41ac733f1c5263f2d0e52aa2f1b38fe0",
+  "changelog": "Perbaikan tampilan responsif penuh untuk HP, Tablet/iPad, dan Laptop/Desktop (Sidebar di layar lebar, kartu KPI & katalog proporsional) serta dukungan instalasi iOS (iPhone/iPad PWA + proyek native ios/)."
 }
