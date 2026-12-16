@@ -1,8 +1,8 @@
 {
   "appName": "GSI",
-  "versionName": "1.5.0",
-  "versionCode": 13,
-  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.5.0-release.apk",
-  "apkSha256": "c583483d9d1489d07db050056e83e6cba118f744281bb813079cf6a426e4358b",
-  "changelog": "Fitur baru v1.5.0: Hapus label GSI Tasikmalaya, pendaftaran Member wajib persetujuan Admin/Kasir (tercatat jelas asal akun Kasir & tokonya), pengajuan Reseller wajib persetujuan Admin + Link Google Maps & Nama Toko dan otomatis membuatkan Akun Kasir atas nama toko Reseller."
+  "versionName": "1.6.0",
+  "versionCode": 14,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.6.0-release.apk",
+  "apkSha256": "0b8ebe33df99bde3e27db73439b40a01a83fe4856d2a0ee4f5b41ece6947b077",
+  "changelog": "Fitur baru v1.6.0: Super Admin (Developer) & Kasir (Reseller) — Admin memiliki kendali penuh untuk mengubah/edit semua akun (Reseller ke Member, Member ke Pembeli Biasa, naikkan level, edit profil/toko/GMaps, reset password, batalkan status, hingga hapus akun permanen)."
 }
