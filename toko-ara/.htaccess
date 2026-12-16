@@ -7,7 +7,7 @@ DirectoryIndex index.html
 </IfModule>
 
 <IfModule mod_headers.c>
-    # Pastikan PWA selalu mengecek versi terbaru secara otomatis (anti-nyangkut cache lama)
+    # Pastikan PWA & updater selalu mengecek versi terbaru secara otomatis
     <FilesMatch "^(index\.html|version\.json|app_update\.json|manifest\.json|flutter_bootstrap\.js|flutter_service_worker\.js)$">
         Header set Cache-Control "no-cache, no-store, must-revalidate"
         Header set Pragma "no-cache"
@@ -15,13 +15,17 @@ DirectoryIndex index.html
     </FilesMatch>
 
     <FilesMatch "\.apk$">
-        Header set Content-Disposition "attachment; filename=TokoAraPOS-v1.0.0-release.apk"
+        Header set Content-Disposition "attachment; filename=TokoAra-v1.2.0-release.apk"
     </FilesMatch>
 </IfModule>
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteBase /toko-ara/
+
+    # Redirect URL lama agar HP versi sebelumnya tetap otomatis dapat v1.2.0
+    RewriteRule ^downloads/TokoAraPOS-v1\.0\.0-release\.apk$ /toko-ara/downloads/TokoAra-v1.2.0-release.apk [R=302,L]
+
     RewriteRule ^api/ - [L]
     RewriteRule ^downloads/ - [L]
     RewriteCond %{REQUEST_FILENAME} !-f

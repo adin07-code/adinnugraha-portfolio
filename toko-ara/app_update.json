@@ -2,7 +2,7 @@
   "appName": "TokoAra",
   "versionName": "1.2.0",
   "versionCode": 3,
-  "apkUrl": "https://adinnugraha.site/toko-ara/downloads/TokoAraPOS-v1.0.0-release.apk",
+  "apkUrl": "https://adinnugraha.site/toko-ara/downloads/TokoAra-v1.2.0-release.apk",
   "apkSha256": "7bb4ad9fcd5c47f6096dd9a1d2afbc574e0ef77560be89d7f0a989dfc328bd48",
   "changelog": "Keamanan diperketat: Password SHA-256, Proteksi Brute-Force, Anti-Screenshot, Verifikasi SHA-256 APK Update, Database Anti-Hilang (Backup Ganda + Export/Restore), & Hardening API Hostinger."
 }
