@@ -1,8 +1,8 @@
 {
   "appName": "GSI",
-  "versionName": "1.4.4",
-  "versionCode": 12,
-  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.4.4-release.apk",
-  "apkSha256": "604045b2e887c4398fec62df298f4db9f3c489df56c1ef1919d6f4ba8f7dce1a",
-  "changelog": "Penambahan field Email pada Register Pembeli, Tab Akun (bisa tambah/edit Email kapan saja), Daftar Member, review Reseller Admin, serta dukungan login menggunakan Username atau Email."
+  "versionName": "1.5.0",
+  "versionCode": 13,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.5.0-release.apk",
+  "apkSha256": "c583483d9d1489d07db050056e83e6cba118f744281bb813079cf6a426e4358b",
+  "changelog": "Fitur baru v1.5.0: Hapus label GSI Tasikmalaya, pendaftaran Member wajib persetujuan Admin/Kasir (tercatat jelas asal akun Kasir & tokonya), pengajuan Reseller wajib persetujuan Admin + Link Google Maps & Nama Toko dan otomatis membuatkan Akun Kasir atas nama toko Reseller."
 }
