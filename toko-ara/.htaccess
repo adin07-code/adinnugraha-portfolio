@@ -3,9 +3,17 @@ DirectoryIndex index.html
 
 <IfModule mod_mime.c>
     AddType application/vnd.android.package-archive .apk
+    AddType application/manifest+json .json
 </IfModule>
 
 <IfModule mod_headers.c>
+    # Pastikan PWA selalu mengecek versi terbaru secara otomatis (anti-nyangkut cache lama)
+    <FilesMatch "^(index\.html|version\.json|manifest\.json|flutter_bootstrap\.js|flutter_service_worker\.js)$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+    </FilesMatch>
+
     <FilesMatch "\.apk$">
         Header set Content-Disposition "attachment; filename=TokoAraPOS-v1.0.0-release.apk"
     </FilesMatch>
