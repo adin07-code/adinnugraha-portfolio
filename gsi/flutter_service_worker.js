@@ -7,7 +7,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "e9d1e4ca42cffcbd1552661c91da4858
 "assets/AssetManifest.bin.json": "ed442e19edb5d46eb560f5e646a2bfa1",
 "assets/assets/images/logo_gsi.png": "616a35b59a5de0e86c744d95a537aec1",
 "assets/FontManifest.json": "dc3d03800ccca4601324923c0b1d6d57",
-"assets/fonts/MaterialIcons-Regular.otf": "184bb87cb5ebcf6a39ca2162c4cab667",
+"assets/fonts/MaterialIcons-Regular.otf": "f5a0d0eb7f586567d6385ce85875ad7a",
 "assets/NOTICES": "32e782ae8cd874b29b5b4b23d6afd48e",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "33b7d9392238c04c131b6ce224e13711",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
@@ -26,16 +26,16 @@ const RESOURCES = {"assets/AssetManifest.bin": "e9d1e4ca42cffcbd1552661c91da4858
 "canvaskit/skwasm_heavy.wasm": "b0be7910760d205ea4e011458df6ee01",
 "favicon.png": "eb95a66bfeeb8a27f42e6bb8dc619afc",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
-"flutter_bootstrap.js": "9d70afee8b60927df06c663f9f94d03f",
+"flutter_bootstrap.js": "84b5e2b3861586242a56bb09c7aa1bfe",
 "icons/Icon-192.png": "cdda1b5d18015a98bd5be7b5845ec5c3",
 "icons/Icon-512.png": "e14add7e8c84175b68aedec25e3f50e3",
 "icons/Icon-maskable-192.png": "10d58714f8ef7133e5eb2adf4c4a9317",
 "icons/Icon-maskable-512.png": "cbc4e912005ebee7acca65245831bb6a",
 "index.html": "40b9f9b08ba6d2f3a88f88af4a5774da",
 "/": "40b9f9b08ba6d2f3a88f88af4a5774da",
-"main.dart.js": "593a21f4a03115e7768fc0cde9d81a4b",
+"main.dart.js": "e69a094f121a6f5d67359b70668ed15e",
 "manifest.json": "d155371dc699a298ec0ae3df94900fb3",
-"version.json": "85fb73c4a7de38b0034e638109d8c37a"};
+"version.json": "a1a0744570d48beeae1a651accf62f51"};
 // The application shell files that are downloaded before a service worker can
 // start.
 const CORE = ["main.dart.js",

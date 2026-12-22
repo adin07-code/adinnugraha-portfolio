@@ -1,8 +1,8 @@
 {
   "appName": "GSI",
-  "versionName": "2.0.0",
-  "versionCode": 20,
-  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v2.0.0-release.apk",
-  "apkSha256": "7f252e560696f0a9043d64d5e1c79e542e7fcb611e52ecbd48dd97c741418d75",
-  "changelog": "Rilis Besar v2.0.0 (Production Grade): 1) Sinkronisasi Idempotent + Antrean Retry + Resolusi Konflik (Merge/Server/Lokal). 2) Jurnal Audit Immutable + Void/Reversal Nota (bukan hapus keras). 3) Checkout Lock & anti double-deduction stok order online. 4) RBAC ketat + masking HPP/Modal/Profit & API Key dari Kasir. 5) Tutup Kasir Blind Count (selisih tunai) & Ekspor CSV/Excel. 6) Backup Terenkripsi (.gsienc) + Auto-Backup Terjadwal + Dry-Run Restore + Mode Maintenance. 7) Beranda ringan & tampilan 4 level harga rapi."
+  "versionName": "2.1.0",
+  "versionCode": 21,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v2.1.0-release.apk",
+  "apkSha256": "24437f54caad412f362e23639e2e0cf705f24f0ef27d003c62d2c072ebea5f6d",
+  "changelog": "Rilis v2.1.0 (Operational Architecture): 1) Portal Reseller B2B terpisah (plafon kredit tempo B2B, harga kontrak, order grosir +5, & 1-tap Pesan Lagi — tidak menyentuh laci Kasir internal). 2) Izin shift Kasir granular / SoD (Restok PO, Stok Opname, batas diskon maks %) yang bisa di-toggle Admin per shift. 3) Alur Persetujuan Void & Diskon berjenjang dari Kasir ke Admin. 4) Layar Kurir khusus untuk Serah Terima POD (penerima + ref foto + COD), Gagal Kirim, & Retur Lapangan (auto-pulihkan stok & plafon B2B). 5) Rekap Setoran COD Kurir terpisah total dari laci Kasir agar selisih tunai tidak saling menutupi."
 }
