@@ -1,8 +1,8 @@
 {
   "appName": "GSI",
-  "versionName": "1.9.0",
-  "versionCode": 19,
-  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.9.0-release.apk",
-  "apkSha256": "74c9ef454efea5fc232933475b1e436c51d198a1ea72d140fd78d4c26b005746",
-  "changelog": "Fitur baru v1.9.0: Lacak Pesanan ala Shopee & Tokopedia — 5 tahap pengiriman (Dibuat -> Dikemas -> Dikirim -> Tiba -> Selesai), pilihan kurir & No. Resi dengan tombol salin, timeline pelacakan vertikal (waktu, lokasi & keterangan), tab filter status pesanan, konfirmasi Pesanan Diterima untuk pembeli, serta panel update status/resi/lokasi untuk Admin & Kasir."
+  "versionName": "2.0.0",
+  "versionCode": 20,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v2.0.0-release.apk",
+  "apkSha256": "7f252e560696f0a9043d64d5e1c79e542e7fcb611e52ecbd48dd97c741418d75",
+  "changelog": "Rilis Besar v2.0.0 (Production Grade): 1) Sinkronisasi Idempotent + Antrean Retry + Resolusi Konflik (Merge/Server/Lokal). 2) Jurnal Audit Immutable + Void/Reversal Nota (bukan hapus keras). 3) Checkout Lock & anti double-deduction stok order online. 4) RBAC ketat + masking HPP/Modal/Profit & API Key dari Kasir. 5) Tutup Kasir Blind Count (selisih tunai) & Ekspor CSV/Excel. 6) Backup Terenkripsi (.gsienc) + Auto-Backup Terjadwal + Dry-Run Restore + Mode Maintenance. 7) Beranda ringan & tampilan 4 level harga rapi."
 }
