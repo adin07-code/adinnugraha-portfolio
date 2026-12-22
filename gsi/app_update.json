@@ -1,8 +1,8 @@
 {
   "appName": "GSI",
-  "versionName": "2.1.0",
-  "versionCode": 21,
-  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v2.1.0-release.apk",
-  "apkSha256": "24437f54caad412f362e23639e2e0cf705f24f0ef27d003c62d2c072ebea5f6d",
-  "changelog": "Rilis v2.1.0 (Operational Architecture): 1) Portal Reseller B2B terpisah (plafon kredit tempo B2B, harga kontrak, order grosir +5, & 1-tap Pesan Lagi — tidak menyentuh laci Kasir internal). 2) Izin shift Kasir granular / SoD (Restok PO, Stok Opname, batas diskon maks %) yang bisa di-toggle Admin per shift. 3) Alur Persetujuan Void & Diskon berjenjang dari Kasir ke Admin. 4) Layar Kurir khusus untuk Serah Terima POD (penerima + ref foto + COD), Gagal Kirim, & Retur Lapangan (auto-pulihkan stok & plafon B2B). 5) Rekap Setoran COD Kurir terpisah total dari laci Kasir agar selisih tunai tidak saling menutupi."
+  "versionName": "2.2.0",
+  "versionCode": 22,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v2.2.0-release.apk",
+  "apkSha256": "5215e289ae348e8cbcb68cd5da55ff7dee4d1c18fd3b1f2d83d62b9f4eade8ef",
+  "changelog": "Rilis v2.2.0 (Multi-Toko & Enterprise Hardening): 1) Peran baru Kepala Cabang (kacab/kacab) terikat 1 cabang (approval void/diskon, laporan cabang, transfer stok, tanpa akses Cloud Sync). 2) Isolasi stok per cabang (on_hand, reserved, in_transit) & Transfer Stok Antar Cabang (DRAFT -> APPROVED -> IN_TRANSIT -> RECEIVED_PARTIAL/FULL + catat barang rusak). 3) Nomor nota terstruktur {STORE}-{TERMINAL}-{YYYYMMDD}-{SEQ} & kunci konteks cabang Kasir (termasuk penugasan sementara tercatat). 4) Anti-fraud: naik tier Member HANYA dari transaksi lunas (bukan kasbon/COD belum bayar), blokir Reset Maintenance jika sync pending, jurnal append-only anti-overwrite saat Merge, & Force Ganti Password. 5) Pembersihan nama ADMIN TOKOARA -> ADMIN GSI & skema SQL migrasi Multi-Toko."
 }
