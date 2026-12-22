@@ -1,8 +1,8 @@
 {
   "appName": "GSI",
-  "versionName": "1.8.1",
-  "versionCode": 18,
-  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.8.1-release.apk",
-  "apkSha256": "303ec25fabc353f4b8b43d9289a58da177b644f15d729e21cf490726aa5650d6",
-  "changelog": "Pembaruan v1.8.1: Menambahkan 1 akun dummy di setiap kategori akun (admin, reseller, member, bronze, silver, gold, platinum, pembeli) dengan migrasi skema v6 agar siap langsung diuji di semua tingkatan harga."
+  "versionName": "1.9.0",
+  "versionCode": 19,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.9.0-release.apk",
+  "apkSha256": "74c9ef454efea5fc232933475b1e436c51d198a1ea72d140fd78d4c26b005746",
+  "changelog": "Fitur baru v1.9.0: Lacak Pesanan ala Shopee & Tokopedia — 5 tahap pengiriman (Dibuat -> Dikemas -> Dikirim -> Tiba -> Selesai), pilihan kurir & No. Resi dengan tombol salin, timeline pelacakan vertikal (waktu, lokasi & keterangan), tab filter status pesanan, konfirmasi Pesanan Diterima untuk pembeli, serta panel update status/resi/lokasi untuk Admin & Kasir."
 }
