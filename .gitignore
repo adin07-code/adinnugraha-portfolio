@@ -1,0 +1,15 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*recovery-codes*
+
+# Local assets / drafts not meant for public web root
+assets/img/linkedin-banner.png
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
