@@ -1,8 +1,8 @@
 {
   "appName": "GSI",
-  "versionName": "1.8.0",
-  "versionCode": 17,
-  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.8.0-release.apk",
-  "apkSha256": "6c3ce629d55ac10640913ee147b959ca253936b1d0fd4a1d8c296fd2d99f988d",
-  "changelog": "Pembaruan v1.8.0: Database dibersihkan total (migrasi skema v5) — semua data demo barang, customer, supplier, penjualan, pembelian, pesanan, riwayat stok, dan akun lama dihapus, hanya menyisakan 1 akun Admin (Master) siap dipakai dari nol."
+  "versionName": "1.8.1",
+  "versionCode": 18,
+  "apkUrl": "https://adinnugraha.site/gsi/downloads/GSI-v1.8.1-release.apk",
+  "apkSha256": "303ec25fabc353f4b8b43d9289a58da177b644f15d729e21cf490726aa5650d6",
+  "changelog": "Pembaruan v1.8.1: Menambahkan 1 akun dummy di setiap kategori akun (admin, reseller, member, bronze, silver, gold, platinum, pembeli) dengan migrasi skema v6 agar siap langsung diuji di semua tingkatan harga."
 }
