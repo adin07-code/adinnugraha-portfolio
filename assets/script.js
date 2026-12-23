@@ -206,7 +206,7 @@
   // =========================================================
   // Scroll Progress Bar, Sticky Glass Navbar, Scroll-Spy & Parallax
   // =========================================================
-  const trackedSections = ['tentang', 'keahlian', 'proyek', 'pengalaman', 'kontak']
+  const trackedSections = ['about', 'skills', 'projects', 'experience', 'contact']
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 
@@ -325,7 +325,7 @@
       try {
         await navigator.clipboard.writeText(email);
         const orig = copyBtn.textContent;
-        copyBtn.textContent = 'Email Tersalin ✓';
+        copyBtn.textContent = 'Email Copied ✓';
         setTimeout(() => {
           copyBtn.textContent = orig;
         }, 2000);
@@ -353,7 +353,7 @@
       if (!lightbox || !lightboxImg) return;
       lightboxImg.src = btn.getAttribute('data-zoom-src') || '';
       if (lightboxTitle) {
-        lightboxTitle.textContent = btn.getAttribute('data-zoom-title') || 'Preview Proyek';
+        lightboxTitle.textContent = btn.getAttribute('data-zoom-title') || 'Project Preview';
       }
       lightbox.classList.add('open');
       lightbox.setAttribute('aria-hidden', 'false');
