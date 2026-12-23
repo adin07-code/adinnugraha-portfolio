@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /gsi/api/
+
+Sitemap: https://adinnugraha.site/sitemap.xml

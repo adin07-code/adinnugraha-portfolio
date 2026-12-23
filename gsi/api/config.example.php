@@ -4,8 +4,8 @@
  * dan isi kredensial Database MySQL dari hPanel Hostinger Anda.
  */
 return [
-    // Ganti API Key ini dan samakan dengan yang diisi di menu Cloud Sync aplikasi HP
-    'api_key' => 'GSI-TOKO-ARA-2026-KEY',
+    // Ganti dengan API Key acak yang kuat (minimal 32 karakter) di config.php (jangan commit config.php!)
+    'api_key' => 'CHANGE_ME_STRONG_SECRET_KEY',
 
     // Kredensial MySQL dari Hostinger hPanel -> Databases
     // Jika belum mengisi MySQL (db_name kosong), API otomatis menggunakan fallback storage JSON privat.

@@ -14,22 +14,23 @@ header('Referrer-Policy: no-referrer');
 header('Cache-Control: no-store, no-cache, must-revalidate');
 
 $configPath = __DIR__ . '/config.php';
-$config = file_exists($configPath)
-    ? require $configPath
-    : require __DIR__ . '/config.example.php';
+if (!file_exists($configPath)) {
+    http_response_code(503);
+    echo json_encode(['ok' => false, 'error' => 'Service unavailable: API belum dikonfigurasi di server.'], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    exit;
+}
+$config = require $configPath;
 
-// Strict CORS Headers
+// Strict CORS Headers (hanya origin yang diizinkan secara eksplisit)
 $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
 $allowedOrigins = $config['allowed_origins'] ?? [
     'https://adinnugraha.site',
     'https://www.adinnugraha.site',
     'https://toko.adinnugraha.site',
 ];
-if ($origin && in_array($origin, $allowedOrigins, true)) {
+if ($origin !== '' && in_array($origin, $allowedOrigins, true)) {
     header("Access-Control-Allow-Origin: {$origin}");
     header('Vary: Origin');
-} elseif ($origin === '') {
-    header('Access-Control-Allow-Origin: *');
 }
 header('Access-Control-Allow-Methods: GET, POST, OPTIONS');
 header('Access-Control-Allow-Headers: Content-Type, Accept, X-API-Key');
@@ -76,10 +77,13 @@ if ($window['count'] > 60) {
     respond(['ok' => false, 'error' => 'Terlalu banyak permintaan. Coba lagi 1 menit.'], 429);
 }
 
-// Validasi API Key (wajib header X-API-Key, constant-time compare)
-$expectedKey = (string)($config['api_key'] ?? '');
+// Validasi API Key (wajib terkonfigurasi kuat di config.php & dikirim via X-API-Key)
+$expectedKey = trim((string)($config['api_key'] ?? ''));
+if ($expectedKey === '' || $expectedKey === 'CHANGE_ME_STRONG_SECRET_KEY') {
+    respond(['ok' => false, 'error' => 'Service unavailable: API Key server belum dikonfigurasi.'], 503);
+}
 $providedKey = $_SERVER['HTTP_X_API_KEY'] ?? '';
-if ($expectedKey !== '' && !hash_equals($expectedKey, (string)$providedKey)) {
+if (!hash_equals($expectedKey, (string)$providedKey)) {
     respond(['ok' => false, 'error' => 'Unauthorized: API Key tidak valid'], 401);
 }
 
@@ -170,7 +174,10 @@ try {
         if ($contentLength > 10 * 1024 * 1024) {
             respond(['ok' => false, 'error' => 'Ukuran data melebihi batas 10 MB'], 413);
         }
-        $rawBody = (string)file_get_contents('php://input');
+        $rawBody = (string)file_get_contents('php://input', false, null, 0, (10 * 1024 * 1024) + 1);
+        if (strlen($rawBody) > 10 * 1024 * 1024) {
+            respond(['ok' => false, 'error' => 'Ukuran data melebihi batas 10 MB'], 413);
+        }
         $body = json_decode($rawBody, true);
         if (!is_array($body) || !isset($body['snapshot']) || !is_array($body['snapshot'])) {
             respond(['ok' => false, 'error' => 'Payload snapshot JSON tidak valid'], 400);

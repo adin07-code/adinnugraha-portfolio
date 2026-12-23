@@ -1764,6 +1764,10 @@ body {
   }
 }
 
+.timeline-links {
+  margin-top: 0.85rem;
+}
+
 /* Respect accessibility motion preferences */
 @media (prefers-reduced-motion: reduce) {
   html {
