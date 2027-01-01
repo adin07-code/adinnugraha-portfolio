@@ -76,30 +76,24 @@
   }
 
   // =========================================================
-  // Bidirectional Up/Down Scroll Reveal Engine
-  // Animates smoothly BOTH when scrolling DOWN and scrolling UP
-  // Dual-observer hysteresis guarantees zero edge flicker
+  // One-Shot Scroll Reveal Engine
+  // Reveals each section smoothly once on entry — never re-hides
+  // when scrolling up or exporting/printing the page
   // =========================================================
   const revealEls = Array.from(document.querySelectorAll('[data-reveal]'));
 
   if (!prefersReducedMotion && 'IntersectionObserver' in window && revealEls.length > 0) {
     root.classList.add('js-scroll-ready');
 
-    // Stage elements based on initial viewport position
     const initiallyVisible = [];
     revealEls.forEach((el) => {
       const rect = el.getBoundingClientRect();
-      if (rect.top < window.innerHeight * 0.96 && rect.bottom > 0) {
-        el.classList.add('from-bottom');
+      el.classList.add('from-bottom');
+      if (rect.top < window.innerHeight * 0.96) {
         initiallyVisible.push(el);
-      } else if (rect.bottom <= 0) {
-        el.classList.add('from-top');
-      } else {
-        el.classList.add('from-bottom');
       }
     });
 
-    // Reveal above-the-fold items smoothly on initial paint
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
         initiallyVisible.forEach((el) => {
@@ -110,97 +104,30 @@
       });
     });
 
-    // Enter observer: triggers smooth entrance animation
     const enterObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
           const el = entry.target;
           if (!el.classList.contains('is-visible')) {
-            el.classList.remove('is-resetting');
             el.classList.add('is-visible');
             const counter = el.querySelector('[data-count-to]');
             if (counter) animateCounter(counter);
           }
+          enterObserver.unobserve(el);
         });
       },
       {
-        rootMargin: '-5% 0px -5% 0px',
+        rootMargin: '0px 0px -4% 0px',
         threshold: 0.04,
       }
     );
 
-    // Exit observer: resets ONLY when completely off-screen (+24px buffer)
-    // Re-orients start direction (.from-top vs .from-bottom) for seamless UP & DOWN re-entry
-    const exitObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) return;
-          const el = entry.target;
-          if (!el.classList.contains('is-visible')) return;
-          if (el.classList.contains('hidden')) return;
-
-          const rect = entry.boundingClientRect;
-          const exitedAbove = rect.bottom <= 0;
-          const exitedBelow = rect.top >= window.innerHeight;
-          if (!exitedAbove && !exitedBelow) return;
-
-          el.classList.add('is-resetting');
-          el.classList.remove('is-visible', 'from-top', 'from-bottom', 'filter-pop');
-          el.style.animationDelay = '';
-          el.classList.add(exitedAbove ? 'from-top' : 'from-bottom');
-
-          // Re-enable transitions on next frame after off-screen reposition
-          requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-              el.classList.remove('is-resetting');
-            });
-          });
-        });
-      },
-      {
-        rootMargin: '24px 0px 24px 0px',
-        threshold: 0,
-      }
-    );
-
     revealEls.forEach((el) => {
-      enterObserver.observe(el);
-      exitObserver.observe(el);
+      if (!initiallyVisible.includes(el)) {
+        enterObserver.observe(el);
+      }
     });
-
-    // Keep off-screen reveal directions synced even after instant anchor jumps
-    let syncTimer = null;
-    function syncOffscreenRevealDirections() {
-      revealEls.forEach((el) => {
-        if (el.classList.contains('hidden')) return;
-        const rect = el.getBoundingClientRect();
-        if (rect.bottom <= -24) {
-          if (!el.classList.contains('from-top') || el.classList.contains('is-visible')) {
-            el.classList.add('is-resetting');
-            el.classList.remove('is-visible', 'from-bottom', 'filter-pop');
-            el.classList.add('from-top');
-            requestAnimationFrame(() => el.classList.remove('is-resetting'));
-          }
-        } else if (rect.top >= window.innerHeight + 24) {
-          if (!el.classList.contains('from-bottom') || el.classList.contains('is-visible')) {
-            el.classList.add('is-resetting');
-            el.classList.remove('is-visible', 'from-top', 'filter-pop');
-            el.classList.add('from-bottom');
-            requestAnimationFrame(() => el.classList.remove('is-resetting'));
-          }
-        }
-      });
-    }
-
-    window.addEventListener(
-      'scroll',
-      () => {
-        clearTimeout(syncTimer);
-        syncTimer = setTimeout(syncOffscreenRevealDirections, 160);
-      },
-      { passive: true }
-    );
   }
 
   // =========================================================
@@ -346,12 +273,20 @@
     if (!lightbox) return;
     lightbox.classList.remove('open');
     lightbox.setAttribute('aria-hidden', 'true');
+    if (lightboxImg) {
+      lightboxImg.hidden = true;
+      lightboxImg.removeAttribute('src');
+    }
   }
 
   document.querySelectorAll('.project-thumb').forEach((btn) => {
     btn.addEventListener('click', () => {
       if (!lightbox || !lightboxImg) return;
-      lightboxImg.src = btn.getAttribute('data-zoom-src') || '';
+      const src = btn.getAttribute('data-zoom-src') || '';
+      if (src) {
+        lightboxImg.src = src;
+        lightboxImg.hidden = false;
+      }
       if (lightboxTitle) {
         lightboxTitle.textContent = btn.getAttribute('data-zoom-title') || 'Project Preview';
       }
